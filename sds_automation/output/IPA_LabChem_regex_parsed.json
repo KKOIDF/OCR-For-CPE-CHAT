@@ -1,0 +1,65 @@
+{
+  "section_1": {
+    "product_form": "Substance",
+    "substance_name": "Isopropyl Alcohol (2-Propanol)",
+    "cas_number": "67-63-0",
+    "product_code": "LC15750",
+    "formula": "C3H8O",
+    "recommended_use": "Laboratory chemicals",
+    "supplier_name": null,
+    "emergency_number": "CHEMTREC: 1-800-424-9300 or +1-703-741-5970",
+    "synonyms": [
+      "1-methylethanol",
+      "1-methylethyl alcohol",
+      "2-hydroxypropane",
+      "dimethyl carbinol",
+      "ethyl carbinol"
+    ]
+  },
+  "section_2": {
+    "signal_word": "Danger",
+    "hazard_statements": [
+      "H225 - Highly flammable liquid and vapour",
+      "H319 - Causes serious eye irritation",
+      "H335 - May cause respiratory irritation"
+    ],
+    "precautionary_statements": [
+      "P210 - Keep away from heat",
+      "P233 - Keep container tightly closed.",
+      "P240 - Ground/bond container and receiving equipment.",
+      "P241 - Use explosion-proof electrical",
+      "P242 - Use only non-sparking tools.",
+      "P243 - Take precautionary measures against static discharge.",
+      "P261 - Avoid breathing mist",
+      "P264 - Wash exposed skin thoroughly after handling.",
+      "P271 - Use only outdoors or in a well-ventilated area.",
+      "P280 - Wear eye protection",
+      "P303+P361+P353 - IF ON SKIN (or hair): Remove/Take off immediately all contaminated",
+      "P304+P340 - IF INHALED: Remove person to fresh air and keep comfortable for breathing.",
+      "P305+P351+P338 - IF IN EYES: Rinse cautiously with water for several minutes. Remove",
+      "P312 - Call a POISON CENTER or doctor/physician if you feel unwell.",
+      "P337+P313 - If eye irritation persists: Get medical advice/attention.",
+      "P370+P378 - In case of fire:  Use dry chemical powder",
+      "P403+P233 - Store in a well-ventilated place. Keep container tightly closed.",
+      "P403+P235 - Store in a well-ventilated place. Keep cool.",
+      "P405 - Store locked up.",
+      "P501 - Dispose of contents/container to comply with local"
+    ],
+    "ghs_classification": [
+      "Flam. Liq. 2, H225",
+      "Eye Irrit. 2A, H319",
+      "STOT SE 3, H335",
+      "Skin rash/inflammation. Impaired memory.",
+      "Eye protection:",
+      "Skin and body protection:",
+      "Acute toxicity (oral) : Not classified",
+      "Acute toxicity (dermal) : Not classified",
+      "Acute toxicity (inhalation) : Not classified",
+      "Skin corrosion/irritation : Not classified",
+      "STOT-single exposure : May cause respiratory irritation.",
+      "STOT-repeated exposure : Not classified",
+      "Skin and eye contact.",
+      "Skin rash/inflammation. Impaired memory."
+    ]
+  }
+}
